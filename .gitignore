@@ -1,0 +1,4 @@
+# Optional local scratch / editor files
+.DS_Store
+Thumbs.db
+*.tmp
